@@ -1,3 +1,4 @@
+# Volume 1: Two Step, Chapter 1: Yuki's Death #
 5 Years ago... (The game event is 2011)
 
 The Capital of Cyroland.
