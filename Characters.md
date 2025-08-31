@@ -63,16 +63,16 @@ Squad: WL Engineering department
 Age: 19
 
 Other 
-Igor 
-A veteran soldier from Dazia highly skilled in combat warfare. he have a combat drone to help him to fight in long range. Lorewise a very chill guy Weapon: 
+Igor Ivanov
+A veteran soldier from Dazia highly skilled in combat warfare. he have a combat drone to help him to fight in long range. Lorewise a very chill guy. He is the head of training center of the WL and he trains other WL member.
 Gameplay wise: The cool DPS tower who also have drone to attack. Drone are always active even if he is stun, until himself got sell- (tower defense function)
-Weapon: LMG 
+Weapon: LMG
 Military organization: Winter Liberation
 Squad: WL Front
-Age: 32
+Age: 40-50, unconfirmed
 
 Restia 
-Restia interestinly an Aterian. He once fight tje Winter Liberation (on Betrayal level), but he defected after that, that is a chances he said.
+Restia interestinly an Aterian. He once fight the Winter Liberation (on Betrayal level), but he defected after that, that is a chances he said.
 Gameplay wise: Restia will give target more damage taken from any sources, melee with bayonet will give more percent of it.
 Weapon: A bayonet rifle 
 Military organization: Winter Liberation
