@@ -69,7 +69,7 @@ Gameplay wise: The cool DPS tower who also have drone to attack. Drone are alway
 Weapon: LMG
 Military organization: Winter Liberation
 Squad: WL Front
-Age: 40-50, unconfirmed
+Age: 49
 
 Restia 
 Restia interestinly an Aterian. He once fight the Winter Liberation (on Betrayal level), but he defected after that, that is a chances he said.
