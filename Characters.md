@@ -22,9 +22,9 @@ Weapon: SMG
 Squad: AKARI Squad
 Age: 14
 
-Nekozume Kiri 
-The magic prophet, born from 1900 and died on 1911, got revived with magic knownledge. Since she was born she had a lot of magic capacity unlike other human being. She is 11 though so she can't live alone so she's taking Yuki's lead. For some reason, she's kinda like Suisei but more childish! 
-Gameplay wise: Currently none since she is not yet in the game, though she might have flamethrower magic (a spell using her wand)
+Nekozume Kiri (Touhou char?) 
+The chosen one to be magic prophet. She posses to have infinite storage of memory and infinite mana regen. However, she's 11 so she's childish and she's clueless since she was born on 1900 and died on 1911-. She is Yuki's partner, kinda like step-sibling lol-
+Gamepplay-wise: She is surrounded by 4 books. First 5 second, she will attack normally using the wand, interestingly the projectile have travel time unlike bullets, which will do AoE too. If Kiri is attacking the same enemy for 5 second, she will start using her spell card, using books to cast hundread of bullet per second, but unable to do AoE anywyas-
 Weapon: wand 
 Squad: AKARI Squad
 Age: 11
