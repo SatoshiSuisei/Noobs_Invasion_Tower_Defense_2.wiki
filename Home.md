@@ -3,10 +3,10 @@ NITD 2 is a remastered version of the original NITD, had to change thanks to my 
 
 Gameplay
 Unlike other Tower Defense game, NITD 2 have:
-1) Renaming Tower System
+1) Renaming Tower System (for some reason)
 2) Lots of Level (translation: Difficulty)
-3) A lot of Character as Towers
-4) Most of tower have lore
+3) Towers and some enemy is character
+4) Most of stuff have lore!
 5) Interesting Enemy
 6) Most of stuff have lore!!!
 7) Story Mode
@@ -14,5 +14,9 @@ Unlike other Tower Defense game, NITD 2 have:
 9) Disturbing and cute lore
 10) Big world building
 11) Squad (That is Club if we talk about blue archive)
+12) Terrain and damage type system which give enemy or tower advantage
+13) Floating Island (lobby)
+14) Hard gameplay
+15) many inspiration taken
 
 Each tower have it's own speciality, and you must try your best to survive.
