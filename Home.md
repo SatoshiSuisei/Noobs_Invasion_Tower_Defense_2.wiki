@@ -9,7 +9,7 @@ Unlike other Tower Defense game, NITD 2 have:
 4) Most of stuff have lore!
 5) Interesting Enemy
 6) Most of stuff have lore!!!
-7) Story Mode
+7) Story Mode, or just Visual Novel ye...
 8) The developer have lobby fetish and keep adding stuff in lobby
 9) Disturbing and cute lore
 10) Big world building
